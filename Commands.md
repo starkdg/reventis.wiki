@@ -1,7 +1,7 @@
 # Commands
 
 The Reventis module introduces a data structure to store events, as
-indicated by longitude, latitude and a timestamp.  
+indicated by longitude, latitude and a timestamp. 
 
 These are the commands for interacting with the data structure. 
 
