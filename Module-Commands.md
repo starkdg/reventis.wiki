@@ -68,3 +68,20 @@ number of events.
 Note: longitude values must be in the range -180.0 to 180.0; latitude values in the range -90.0 to 90.0.  
 All time stamps are in the form MM-DD-YYYY HH:MM.
 
+
+```
+reventis.addcategory <key> <event-id> <category-id> ...
+reventis.addcategory <key> <event-id> <category-id> ...
+```
+Returns a simple "OK" string on success.  Add/remove category to individual ids.  Specify any number of
+category ids on the end.  Category ids must be between 1 and 64.  
+
+```
+reventis.query <key> <longitude-range> <latitude-range> <datetime-range> <category-id> ...
+```
+
+Returns a list of events in the specified range.  Any number of category ids can be appended at the end
+to limit the search to items in specified categories.
+
+
+
